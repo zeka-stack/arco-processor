@@ -118,6 +118,26 @@
         </dependency>
     </dependencies>
 
+    <profiles>
+        <!-- 仅隔离定向回归的测试编译，默认构建仍保留全部历史测试。 -->
+        <profile>
+            <id>production-readiness-regression</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-compiler-plugin</artifactId>
+                        <configuration>
+                            <testIncludes>
+                                <testInclude>**/*RegressionTest.java</testInclude>
+                            </testIncludes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+
     <build>
         <resources>
             <resource>

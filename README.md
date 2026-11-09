@@ -284,6 +284,10 @@ public class MyRuntimeHintsRegistrar implements RuntimeHintsRegistrar {
 2. 上次编译生成的配置文件
 3. 当前编译新发现的配置
 
+Java SPI 逐接口合并：某个接口没有新增实现时只跳过该接口，不中断其他服务文件生成。保留手工条目、已有实现，以及一个 provider 注册多个接口的用法；服务文件按实现类名去重、排序。
+
+生产可用性定向回归使用 `-Pproduction-readiness-regression` 配合 `-Dtest=AutoServiceIncrementalRegressionTest`。该 profile 仅编译 `*RegressionTest.java`，用于隔离历史 `ProcessorUtilsTest` 的包名缺口，不表示历史全量测试已修复。回归通过真实 JDK 17 javac 的连续编译与 ServiceLoader 调用验收。
+
 ### 组合注解支持
 
 支持 Spring 的组合注解特性：

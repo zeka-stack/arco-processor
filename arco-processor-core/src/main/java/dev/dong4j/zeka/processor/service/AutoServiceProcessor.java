@@ -247,7 +247,8 @@ public class AutoServiceProcessor extends AbstractMicaProcessor {
                 Set<String> newServices = new HashSet<>(providers.get(providerInterface));
                 if (allServices.containsAll(newServices)) {
                     log("No new service entries being added.");
-                    return;
+                    // 当前接口无变化不代表其余接口也无新增实现，继续生成后续服务文件。
+                    continue;
                 }
 
                 // 3. 合并当前注解处理器扫描出来的新服务提供者
