@@ -92,7 +92,7 @@ arco-processor/
     <dependency>
         <groupId>dev.dong4j</groupId>
         <artifactId>arco-processor-annotation</artifactId>
-        <version>3.0.0-SNAPSHOT</version>
+        <version>2027.2.28</version>
     </dependency>
 </dependencies>
 
@@ -107,7 +107,7 @@ arco-processor/
                     <path>
                         <groupId>dev.dong4j</groupId>
                         <artifactId>arco-processor-core</artifactId>
-                        <version>3.0.0-SNAPSHOT</version>
+                        <version>2027.2.28</version>
                     </path>
                 </annotationProcessorPaths>
             </configuration>

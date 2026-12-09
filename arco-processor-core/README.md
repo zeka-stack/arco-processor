@@ -50,7 +50,7 @@ Spring Boot 配置文件和 Java SPI 配置文件。
             <path>
                 <groupId>dev.dong4j</groupId>
                 <artifactId>arco-processor-core</artifactId>
-                <version>3.0.0-SNAPSHOT</version>
+                <version>2027.2.28</version>
             </path>
         </annotationProcessorPaths>
     </configuration>
