@@ -59,6 +59,13 @@
             <artifactId>spring-boot-autoconfigure-processor</artifactId>
             <version>${spring-boot-dependencies.version}</version>
         </dependency>
+        <!-- 回归用例的 javac 输入使用 Boot 自己的 @AutoConfiguration。 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-autoconfigure</artifactId>
+            <version>${spring-boot-dependencies.version}</version>
+            <scope>test</scope>
+        </dependency>
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-simple</artifactId>
